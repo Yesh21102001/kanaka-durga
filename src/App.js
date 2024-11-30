@@ -33,8 +33,6 @@ function App() {
         </Routes>
 
         <Footer />
-
-        {/* Floating Social Media Buttons for Desktop */}
         <div className="social-icons d-none d-md-flex flex-column position-fixed">
           <a
             href="https://facebook.com"
@@ -61,8 +59,6 @@ function App() {
             <FaInstagram />
           </a>
         </div>
-
-        {/* Floating Action Button for Small Screens */}
         <div className="fab-container d-md-none">
           <button className="fab btn btn-dark" onClick={toggleSocialButtons}>
             {showSocialButtons ? <FaTimes /> : <FaBars />}

@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import video from "../assets/videos/hero1.mp4";
-import event1 from "../assets/event1.jpg";
+import video from "../assets/videos/hero2.mp4";
+import event1 from "../assets/event01.jpg";
 import event2 from "../assets/event2.jpg";
 import event3 from "../assets/event3.jpg";
 import event4 from "../assets/event4.jpg";
