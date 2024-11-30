@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import "bootstrap/dist/css/bootstrap.min.css"; // Import Bootstrap CSS
 import "./Gallery.css";
 import singleVideo from "../../assets/videos/gallery.mp4";
 import image1 from "../../assets/gallery-images/wedding stage inspiration.jpeg";
