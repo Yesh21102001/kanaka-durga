@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import "bootstrap/dist/css/bootstrap.min.css"; // Import Bootstrap CSS
 import "./Gallery.css";
 import singleVideo from "../../assets/videos/gallery.mp4";
 import image1 from "../../assets/gallery-images/wedding stage inspiration.jpeg";
@@ -43,8 +42,8 @@ const Gallery = () => {
   const data = [
     { id: 1, imgSrc: image1 },
     { id: 2, imgSrc: image2 },
-    { id: 3, imgSrc: image13 },
-    { id: 4, imgSrc: image14 },
+    { id: 3, imgSrc: image3 },
+    { id: 4, imgSrc: image4 },
     { id: 5, imgSrc: image5 },
     { id: 6, imgSrc: image6 },
     { id: 7, imgSrc: image7 },
@@ -53,8 +52,8 @@ const Gallery = () => {
     { id: 10, imgSrc: image10 },
     { id: 11, imgSrc: image11 },
     { id: 12, imgSrc: image12 },
-    { id: 13, imgSrc: image3 },
-    { id: 14, imgSrc: image4 },
+    { id: 13, imgSrc: image13 },
+    { id: 14, imgSrc: image14 },
     { id: 15, imgSrc: image15 },
     { id: 16, imgSrc: image16 },
     { id: 17, imgSrc: image17 },
