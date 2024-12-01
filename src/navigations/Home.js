@@ -229,7 +229,7 @@ const Home = () => {
         </div>
       </div>
       {/* Services Section */}
-      <div className="services-section container-xxl py-5">
+      <div  id="services" className="services-section container-xxl py-5">
         <h2 className="text-center event-main mb-5 fw-bold">Our Services</h2>
         <div className="row justify-content-center">
           {/* Card 1: Catering Services */}
@@ -379,7 +379,7 @@ const Home = () => {
         </div>
       </div>
       {/* .Events Section */}
-      <div className=" events-section conatiner-fluid  ">
+      <div id="events" className=" events-section conatiner-fluid  ">
         <div className=" container-xxl py-5" id="events">
           <h2 className="text-center event-main mb-5 fw-bold">
             Events Organized by Us
@@ -488,7 +488,7 @@ const Home = () => {
         </div>
       </div>
       {/*Contact Section*/}
-      <div className="container-fluid  contact-section py-5 ">
+      <div id="contact" className="container-fluid  contact-section py-5 ">
         <div className="container-xxl ">
           <h2 className=" event-main mb-0 fw-bold">Contact Info</h2>
           <div className="row mt-4">

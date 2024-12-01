@@ -1,11 +1,29 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Logo from "../assets/logo.png";
 import "./Header.css";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+
 const Header = () => {
+  const location = useLocation();
+
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  // Scroll to section when location changes
+  useEffect(() => {
+    const hash = location.hash.replace("#", ""); // Extract hash from URL
+    if (hash) {
+      scrollToSection(hash);
+    }
+  }, [location]);
+
   return (
-    <nav className="navbar navbar-expand-lg  ">
-      <div className="container-fluid ">
+    <nav className="navbar navbar-expand-lg">
+      <div className="container-fluid">
         <img src={Logo} alt="Bootstrap" width="320" height="80" />
         <button
           className="navbar-toggler"
@@ -21,29 +39,34 @@ const Header = () => {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <a className="nav-link " aria-current="page" href="/">
+              <Link className="nav-link" to="/#home">
                 Home
-              </a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link" href="/">
-                About
-              </a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link" href="/">
-                Services
-              </a>
-            </li>
-            <li className="nav-item">
-              <Link to="/gallery">
-                <a className="nav-link">Gallery</a>
               </Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="/">
+              <Link className="nav-link" to="/#about">
+                About
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/#services">
+                Services
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/#events">
+                Category
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/gallery">
+                Gallery
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/#contact">
                 Contact
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
