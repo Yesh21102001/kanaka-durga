@@ -13,12 +13,14 @@
 /* Text styling within the card */
 .review-card p {
   font-size: 1.1rem;
+  font-family: "Lexend", sans-serif;
   color: #333;
   margin: 10px 0;
 }
 
 .name {
   font-size: 1rem;
+  font-family: "Lexend", sans-serif;
   color: #0e0e0e;
   font-weight: 400;
   font-style: italic;
@@ -113,11 +115,11 @@
 
 /* Icon color */
 .icon-color {
-  color: #b91c1c;
+  color: #f55d5d;
 }
 /* General styles for the middle card */
 .middle-card .highlight-card {
-  background-color: #b91c1c; /* Red background for middle card */
+  background-color: #f55d5d; /* Red background for middle card */
   color: #fff; /* Ensure text is visible */
   transform: scale(1.1); /* Emphasize middle card */
   filter: none;
@@ -153,14 +155,14 @@
 @media (max-width: 576px) {
   /* Apply the red background to the first card on small screens */
   .first-card .review-card {
-    background-color: #b91c1c; /* Red background for the first card */
+    background-color: #f55d5d; /* Red background for the first card */
     color: #fff; /* Ensure text is visible */
   }
 
   /* No scaling on mobile for better usability */
   .middle-card .highlight-card {
     transform: scale(1); /* No scaling on mobile */
-    background-color: #b91c1c; /* Red background remains for middle card */
+    background-color: #f55d5d; /* Red background remains for middle card */
   }
 
   .review-card {

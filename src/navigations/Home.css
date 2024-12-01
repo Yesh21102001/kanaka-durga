@@ -1,8 +1,4 @@
-.video-container {
-  height: 600px; /* Set the height of the container */
-  overflow: hidden; /* Ensures video does not overflow the container */
-  position: relative; /* Makes the container ready for positioning adjustments */
-}
+
 
 .video-container video {
   width: 100%; /* Keep video width responsive */
@@ -15,6 +11,7 @@
   height: auto;
 }
 .video-text-overlay {
+
   position: absolute;
   top: 50%;
   left: 50%;
@@ -25,9 +22,74 @@
   font-weight: bold;
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Add shadow for better readability */
 }
+.video-container {
+  position: relative;
+  height: 100vh; /* Full viewport height */
+  width: 100%;
+  overflow: hidden;
+}
+
+.video-blur {
+  object-fit: cover; /* Ensures the video covers the entire container */
+  height: 100%;
+  width: 100%;
+}
+
+.video-text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Centers content both vertically and horizontally */
+  text-align: center; /* Centers text */
+  color: white; /* Text color */
+  width: 100%;
+}
+
+.header-text {
+  font-size: 3.2rem; /* Larger text for header */
+  font-weight: bold;
+  margin-bottom: 10px; /* Spacing below the header */
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.subtext {
+  font-size: 1.25rem; /* Smaller font for subtext */
+  font-weight: 500;
+  margin-bottom: 20px; /* Spacing below the subtext */
+  font-family: 'Lexend', sans-serif;
+
+}
+
+.cta-button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  background-color: #f55d5d; /* Button color */
+  color: white;
+  font-family: 'Lexend', sans-serif;
+
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #f55d5d; /* Button hover color */
+}
 
 #about {
-  background: #b91c1c;
+  background: #f55d5d;
+  
+}
+#about p{
+  font-family: 'Lexend', sans-serif;
+
+}
+#about .section-title{
+  font-family: 'Poppins', sans-serif;
+
+  
 }
 
 /* From Uiverse.io by rmdhnkhsn */ 
@@ -51,7 +113,7 @@
   right: -30%;
   width: 120px;
   height: 120px;
-  background: #b91c1c;
+  background: #f55d5d;
   filter: blur(70px);
   border-radius: 50%;
   transition: width 1s, height 1s;
@@ -64,7 +126,7 @@
   transform: translate(-50%, -50%);
   width: 0;
   height: 0;
-  background: #b91c1c;
+  background: #f55d5d;
   filter: blur(70px);
   border-radius: 50%;
   transition: width 1s, height 1s;
@@ -89,7 +151,7 @@
   background: #fee2e2;
 }
 .card:hover .icon {
-  background: #b91c1c;
+  background: #f55d5d;
   transition: 1s all;
 }
 .card:hover .icon svg,
@@ -108,11 +170,14 @@
 }
 .subtitle {
   color: #7e8882;
-  font-size: 14px;
+  font-size: 13px;
   font-style: normal;
   font-weight: 400;
   line-height: 22px;
+  font-family: 'Lexend', sans-serif;
+
   transition: 1s all;
+  
 }
 .card:hover {
   background: #fee2e2; /* Light hover background */
@@ -134,7 +199,7 @@
 }
 
 .Experience-content h1 {
-  color:#dc2626;
+  color:#f55d5d;
   font-size: 48px;
 }
 
@@ -157,7 +222,7 @@
   content: '';
   width: 80px;
   height: 4px;
-  background: #b91c1c;
+  background: #f55d5d;
   position: absolute;
   bottom: -10px;
   left: 50%;
@@ -178,17 +243,23 @@
   bottom: 10px; /* Adjust the space from the bottom edge */
   left: 50%;
   transform: translateX(-50%);
+  font-family: "Lexend", sans-serif;
+
   /* background: rgba(0, 0, 0, 0.6); Optional: Add a semi-transparent background for better readability */
   color: #fff;
   padding: 5px 10px;
   border-radius: 5px;
-  font-size: 16px;
+  font-size: 24px;
   text-align: center;
   z-index: 4;
   transition: opacity 0.3s ease-in-out;
   opacity: 1; /* Visible by default */
 }
+.event-title{
+  font-family: "Lexend", sans-serif;
+  font-size: 20px;
 
+}
 /* On Hover - Hide Event Head */
 .event-card:hover .event-head {
   opacity: 0; /* Hide on hover */
@@ -243,15 +314,18 @@
 }
 
 .event-description {
-  font-size: 14px;
+  font-size: 16px;
+  font-family: "Lexend", sans-serif;
+  
   margin-top: 10px;
-  color: #ddd;
+  color: #ccc;
   line-height: 1.5;
 }
 
+.Experience-content .row .text-light , .services-section .title, .footer{
+  font-family: "Lexend", sans-serif;
 
-
-
+}
 
 .contact-info {
   padding: 20px;
@@ -259,13 +333,15 @@
 }
 
 .contact-info h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Lexend", sans-serif;
   font-size: 20px;
   font-weight: 600;
   color: #333;
   margin-bottom: 15px;
 }
-
+.contact-form .form-label{
+  font-family: "Lexend", sans-serif;
+}
 .info-item {
   display: flex;
   align-items: center;
@@ -273,7 +349,7 @@
 }
 
 .info-item .contact-icon {
-  color: #b91c1c;
+  color: #f55d5d;
   
   background: #fee2e2;
   border-radius: 10px;
@@ -283,7 +359,7 @@
 }
 
 .info-item span ,.contact-title{
-  font-family: 'Poppins', sans-serif;
+  font-family: "Lexend", sans-serif;
   font-size: 18px;
   color: #555;
 }
@@ -297,7 +373,8 @@
   transition: all 0.2s;
   padding: 10px 20px;
   border-radius: 100px;
-  background: #b91c1c;
+  background: #f55d5d;
+  font-family: "Lexend", sans-serif;
   border: 1px solid transparent;
   display: flex;
   align-items: center;
@@ -305,7 +382,7 @@
 }
 
 .send-btn:hover {
-  background: #b91c1c;
+  background: #f55d5d;
 }
 
 .send-btn > svg {

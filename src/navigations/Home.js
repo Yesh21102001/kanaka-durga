@@ -4,11 +4,13 @@ import event1 from "../assets/event01.jpg";
 import event2 from "../assets/event2.jpg";
 import event3 from "../assets/event3.jpg";
 import event4 from "../assets/event4.jpg";
+import menu from "../assets/videos/Menu.pdf";
 import "./Home.css";
 import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaPhoneAlt,
+  FaUtensils,
 } from "react-icons/fa";
 import Testimonials from "../components/Testimonials";
 
@@ -129,14 +131,14 @@ const Home = () => {
       },
       { threshold: 0.5 }
     );
-  
+
     const currentRefs = countersRefs.current;
     if (currentRefs[0]) {
       currentRefs.forEach((ref) => {
         observer.observe(ref);
       });
     }
-  
+
     return () => {
       if (currentRefs[0]) {
         currentRefs.forEach((ref) => {
@@ -145,7 +147,7 @@ const Home = () => {
       }
     };
   }, [hasCounted]);
-  
+
   if (submitted) {
     // Display a message or navigate to another page
   }
@@ -171,6 +173,10 @@ const Home = () => {
       }, intervalTime);
     });
   };
+  const handleOpenMenu = () => {
+    // Open the PDF in a new tab from the public folder
+    window.open(menu, "_blank");
+  };
 
   return (
     <div>
@@ -180,12 +186,20 @@ const Home = () => {
           <source src={video} type="video/mp4" />
           Your browser does not support the video tag.
         </video>
-      </div>
-      <div className="video-text-overlay">
-        <div className="welcome-text">
-          Welcome to kanakadurga Catering & Supplies
+
+        <div className="video-text-overlay">
+          <div className="header-text">
+            Welcome to Kanakadurga Catering & Supplies
+          </div>
+          <div className="subtext">
+            Delivering quality catering services for every occasion
+          </div>
+          <button className="cta-button" onClick={handleOpenMenu}>
+            <FaUtensils size={24} /> View Menu
+          </button>
         </div>
       </div>
+
       {/* About Section */}
       <div id="about" className="container-fluid py-5 ">
         <div className="container">
@@ -407,7 +421,7 @@ const Home = () => {
               className="col-md-2 col-12 text-center counter1"
               ref={(el) => (countersRefs.current[0] = el)}
             >
-              <h1>{Math.floor(counts[0])}+</h1>
+              <h1 className="fw-bold">{Math.floor(counts[0])}+</h1>
               <h4 className="text-light">{countersData[0].label}</h4>
             </div>
 
@@ -424,7 +438,7 @@ const Home = () => {
               className="col-md-2 col-12 text-center counter2"
               ref={(el) => (countersRefs.current[1] = el)}
             >
-              <h1>{Math.floor(counts[1])}+</h1>
+              <h1 className="fw-bold">{Math.floor(counts[1])}+</h1>
               <h4 className="text-light">{countersData[1].label}</h4>
             </div>
 
@@ -441,7 +455,7 @@ const Home = () => {
               className="col-md-2 col-12 text-center counter1"
               ref={(el) => (countersRefs.current[2] = el)}
             >
-              <h1>{Math.floor(counts[2])}+</h1>
+              <h1 className="fw-bold">{Math.floor(counts[2])}+</h1>
               <h4 className="text-light">{countersData[2].label}</h4>
             </div>
 
@@ -458,7 +472,7 @@ const Home = () => {
               className="col-md-2 col-12 text-center counter2"
               ref={(el) => (countersRefs.current[3] = el)}
             >
-              <h1>{Math.floor(counts[3])}+</h1>
+              <h1 className="fw-bold">{Math.floor(counts[3])}+</h1>
               <h4 className="text-light">{countersData[3].label}</h4>
             </div>
           </div>
@@ -482,25 +496,29 @@ const Home = () => {
               <div className="contact-info">
                 <div className="info-item">
                   <FaPhoneAlt className="contact-icon" />
-                  <span>+91 98765 43210</span>
+                  <span>+91 99498 35697</span>
                 </div>
                 <div className="info-item">
                   <FaEnvelope className="contact-icon " />
-                  <span>info@anushacaterers.com</span>
+                  <span>info@skdc.com</span>
                 </div>
                 <div className="info-item">
                   <FaMapMarkerAlt className="contact-icon" />
-                  <span>123, Main Road, Visakhapatnam, India</span>
+                  <span>
+                    Srinivasa Nagar, Madhuruwada, Visakhapatnam, Andhra Pradesh,
+                    530048
+                  </span>
                 </div>
+
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.7305905916432!2d83.34257537421958!3d17.804354390661263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11439a67374d7327%3A0x46ea10d91ee0640d!2sAnusha%20Caterers%20%26%20Lighting%20Suppliers!5e0!3m2!1sen!2sin!4v1728241149958!5m2!1sen!2sin"
-                  height="250"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.326107905104!2d83.35865437517505!3d17.823341283140085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a395b005e5d8351%3A0x1c26d27f6a6f0525!2sSri%20Kanaka%20Durga%20Catering%20%26%20Suppliers!5e0!3m2!1sen!2sin!4v1733029051365!5m2!1sen!2sin"
                   width="100%"
+                  height="250"
                   style={{ border: 0 }}
-                  allowFullScreen
+                  allowfullscreen
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Location of Anusha Caterers & Lighting Suppliers on Google Maps"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Location of Kanaka Durga Catering & Suppliers on Google Maps"
                 ></iframe>
               </div>
             </div>

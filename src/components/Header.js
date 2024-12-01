@@ -36,8 +36,8 @@ const Header = () => {
               </a>
             </li>
             <li className="nav-item">
-              <Link to="/gallery"className="nav-link">
-               Gallery
+              <Link to="/gallery">
+                <a className="nav-link">Gallery</a>
               </Link>
             </li>
             <li className="nav-item">
