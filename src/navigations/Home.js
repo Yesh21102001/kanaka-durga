@@ -1,9 +1,9 @@
 import React, { useEffect, useRef, useState } from "react";
 import video from "../assets/videos/hero2.mp4";
 import event1 from "../assets/event01.jpg";
-import event2 from "../assets/event2.jpg";
-import event3 from "../assets/event3.jpg";
-import event4 from "../assets/event4.jpg";
+import event2 from "../assets/gallery-images/bb47ef8b-c0a0-40fd-ac39-c7468cd95d19.jpeg";
+import event3 from "../assets/gallery-images/622b57f4d6fe6adb2ed2c62c_ultimate-festival-planning-guide.jpeg";
+import event4 from "../assets/gallery-images/974767d5301bedd0e14f0e43d33cdb1b.jpg";
 import menu from "../assets/videos/Menu.pdf";
 import "./Home.css";
 import {
@@ -28,10 +28,10 @@ const events = [
     link: "/wedding-catering",
   },
   {
-    title: "Corporate Events",
+    title: "Festival Events",
     image: event3, // Replace with real event image URL
     description:
-      "Professional catering services for corporate events and meetings.",
+      "Enjoy the festival events with Sri Kanaka Durga Catering & Suppliers",
     link: "/corporate-events",
   },
   {
@@ -41,9 +41,9 @@ const events = [
     link: "/birthday-parties",
   },
   {
-    title: "Outdoor BBQs",
+    title: "House Warming",
     image: event4, // Replace with real event image URL
-    description: "Enjoy a fun-filled BBQ event with your friends and family.",
+    description: "Enjoy a fun-filled House Warming event with your friends and family.",
     link: "/outdoor-bbqs",
   },
 ];
