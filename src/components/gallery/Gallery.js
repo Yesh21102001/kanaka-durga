@@ -38,6 +38,41 @@ import image33 from "../../assets/gallery-images/3f7f929982300c31ac65471d6856eea
 import image34 from "../../assets/gallery-images/3bdbf35d3453f35a111fb284c6dfa23c.jpg";
 import image35 from "../../assets/gallery-images/3b387eca-7c63-4476-8708-9e37a74fdc58.jpeg";
 import image36 from "../../assets/gallery-images/0dd8324c12b3c87e219ab661e908c801.jpg";
+import image38 from "../../assets/videos/IMG-20241201-WA0016.jpg";
+import image39 from "../../assets/videos/IMG-20241201-WA0017.jpg";
+import image40 from "../../assets/videos/IMG-20241201-WA0018.jpg";
+import image41 from "../../assets/videos/IMG-20241201-WA0019.jpg";
+import image42 from "../../assets/videos/IMG-20241201-WA0020.jpg";
+import image43 from "../../assets/videos/IMG-20241201-WA0021.jpg";
+import image44 from "../../assets/videos/IMG-20241201-WA0022.jpg";
+import image45 from "../../assets/videos/IMG-20241201-WA0023.jpg";
+import image46 from "../../assets/videos/IMG-20241201-WA0024.jpg";
+import image47 from "../../assets/videos/IMG-20241201-WA0025.jpg";
+import image48 from "../../assets/videos/IMG-20241202-WA0000.jpg";
+import image49 from "../../assets/videos/IMG-20241202-WA0001.jpg";
+import image50 from "../../assets/videos/IMG-20241202-WA0002.jpg";
+import image51 from "../../assets/videos/IMG-20241202-WA0003.jpg";
+import image52 from "../../assets/videos/IMG-20241202-WA0004.jpg";
+import image53 from "../../assets/videos/IMG-20241202-WA0005.jpg";
+import image54 from "../../assets/videos/IMG-20241202-WA0006.jpg";
+import image55 from "../../assets/videos/IMG-20241202-WA0007.jpg";
+import image56 from "../../assets/videos/IMG-20241202-WA0008.jpg";
+import image57 from "../../assets/videos/IMG-20241202-WA0010.jpg";
+import image58 from "../../assets/videos/IMG-20241202-WA0011.jpg";
+import image59 from "../../assets/videos/IMG-20241202-WA0012.jpg";
+import image60 from "../../assets/videos/IMG-20241202-WA0013.jpg";
+import image61 from "../../assets/videos/IMG-20241202-WA0016.jpg";
+import image62 from "../../assets/videos/IMG-20241202-WA0020.jpg";
+import image63 from "../../assets/videos/IMG-20241202-WA0022.jpg";
+import image64 from "../../assets/videos/IMG-20241202-WA0026.jpg";
+import image65 from "../../assets/videos/IMG-20241202-WA0027.jpg";
+import image66 from "../../assets/videos/IMG-20241202-WA0028.jpg";
+import image67 from "../../assets/videos/IMG-20241202-WA0031.jpg";
+import image68 from "../../assets/videos/IMG-20241202-WA0033.jpg";
+import image69 from "../../assets/videos/IMG-20241202-WA0034.jpg";
+import image70 from "../../assets/videos/IMG-20241202-WA0035.jpg";
+import image71 from "../../assets/videos/IMG-20241202-WA0036.jpg";
+import image72 from "../../assets/videos/IMG-20241202-WA0037.jpg";
 
 const Gallery = () => {
   const data = [
@@ -77,6 +112,41 @@ const Gallery = () => {
     { id: 34, imgSrc: image34 },
     { id: 35, imgSrc: image35 },
     { id: 36, imgSrc: image36 },
+    { id: 37, imgSrc: image38 },
+    { id: 38, imgSrc: image39 },
+    { id: 39, imgSrc: image40 },
+    { id: 40, imgSrc: image41 },
+    { id: 41, imgSrc: image42 },
+    { id: 42, imgSrc: image43 },
+    { id: 43, imgSrc: image44 },
+    { id: 44, imgSrc: image45 },
+    { id: 45, imgSrc: image46 },
+    { id: 46, imgSrc: image47 },
+    { id: 47, imgSrc: image48 },
+    { id: 48, imgSrc: image49 },
+    { id: 49, imgSrc: image50 },
+    { id: 50, imgSrc: image51 },
+    { id: 51, imgSrc: image52 },
+    { id: 52, imgSrc: image53 },
+    { id: 53, imgSrc: image54 },
+    { id: 54, imgSrc: image55 },
+    { id: 55, imgSrc: image56 },
+    { id: 56, imgSrc: image57 },
+    { id: 57, imgSrc: image58 },
+    { id: 58, imgSrc: image59 },
+    { id: 59, imgSrc: image60 },
+    { id: 60, imgSrc: image61 },
+    { id: 61, imgSrc: image62 },
+    { id: 62, imgSrc: image63 },
+    { id: 63, imgSrc: image64 },
+    { id: 64, imgSrc: image65 },
+    { id: 65, imgSrc: image66 },
+    { id: 66, imgSrc: image67 },
+    { id: 67, imgSrc: image68 },
+    { id: 68, imgSrc: image69 },
+    { id: 69, imgSrc: image70 },
+    { id: 70, imgSrc: image71 },
+    { id: 71, imgSrc: image72 },
   ];
 
   const [model, setModel] = useState(false);

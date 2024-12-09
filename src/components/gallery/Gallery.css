@@ -9,17 +9,19 @@
   column-gap: 16px; /* Spacing between columns */
   row-gap: 16px; /* Spacing between rows */
 }
+
 .banner {
   position: relative;
   text-align: center;
   color: white;
+  overflow: hidden; /* Ensures the video stays within the banner boundaries */
 }
 
 .banner-video {
   width: 100%;
-  height: 500px;  
-  filter: blur(1px);
-  object-fit: cover; 
+  height: 500px;
+  filter: blur(4px); /* Increase blur intensity */
+  object-fit: cover;
 }
 
 .banner-text {
