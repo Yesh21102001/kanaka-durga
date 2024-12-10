@@ -73,6 +73,12 @@ import image69 from "../../assets/videos/IMG-20241202-WA0034.jpg";
 import image70 from "../../assets/videos/IMG-20241202-WA0035.jpg";
 import image71 from "../../assets/videos/IMG-20241202-WA0036.jpg";
 import image72 from "../../assets/videos/IMG-20241202-WA0037.jpg";
+import image73 from "../../assets/38612423-2125475357523638-3733261276776759296-n_15_214775-1555504438.jpeg";
+import image74 from "../../assets/andhra-master-catering-services-kanchipuram-ho-kanchipuram-caterers-c2s20tx.jpg";
+import image75 from "../../assets/ashirwad-caterers-sahakara-nagar-bangalore-veg-caterers-q0d1y4k8r3.avif";
+import image76 from "../../assets/Buffet-arrangements-done-for-andhra-style-birthday-party-catering-service-in-Bangalore.jpeg";
+import image77 from "../../assets/caterers-deshapriya-park-lake-stadium-lake-market.jpg";
+import image78 from "../../assets/WhatsApp-Image-2023-11-30-at-11.16.08-PM-800x600.webp";
 
 const Gallery = () => {
   const data = [
@@ -147,6 +153,12 @@ const Gallery = () => {
     { id: 69, imgSrc: image70 },
     { id: 70, imgSrc: image71 },
     { id: 71, imgSrc: image72 },
+    { id: 72, imgSrc: image73 },
+    { id: 73, imgSrc: image74 },
+    { id: 74, imgSrc: image75 },
+    { id: 75, imgSrc: image76 },
+    { id: 76, imgSrc: image77 },
+    { id: 77, imgSrc: image78 },
   ];
 
   const [model, setModel] = useState(false);

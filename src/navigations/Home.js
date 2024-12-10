@@ -189,7 +189,7 @@ const Home = () => {
 
         <div className="video-text-overlay">
           <div className="header-text">
-            Welcome to Kanakadurga Catering & Supplies
+            Welcome to Kanakadurga Catering & Event.suppliers
           </div>
           <div className="subtext">
             Delivering quality catering services for every occasion
@@ -500,7 +500,7 @@ const Home = () => {
                 </div>
                 <div className="info-item">
                   <FaEnvelope className="contact-icon " />
-                  <span>info@skdc.com</span>
+                  <span>sureshyadav3155a2gmail.com</span>
                 </div>
                 <div className="info-item">
                   <FaMapMarkerAlt className="contact-icon" />
