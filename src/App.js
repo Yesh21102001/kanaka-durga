@@ -35,23 +35,16 @@ function App() {
         <Footer />
         <div className="social-icons d-none d-md-flex flex-column position-fixed">
           <a
-            href="https://facebook.com"
+            href="https://www.facebook.com/people/Suresh-Yadav-Korrai/pfbid0J2qsu5g3xxFf9hPXTCQza3qX2RrH9UP7EVJft6Au1s6XEDT1hi6wH9y615VMLWgWl/?rdid=dnOgoNwMc7W76qZc&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EewZiWBAo%2F"
             className="btn btn-primary mb-2"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaFacebook />
           </a>
+          
           <a
-            href="https://twitter.com"
-            className="btn btn-info mb-2"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <FaTwitter />
-          </a>
-          <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/sureshyadavkorrai/"
             className="btn btn-danger"
             target="_blank"
             rel="noopener noreferrer"
