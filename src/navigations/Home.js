@@ -500,7 +500,7 @@ const Home = () => {
                 </div>
                 <div className="info-item">
                   <FaEnvelope className="contact-icon " />
-                  <span>sureshyadav3155a2gmail.com</span>
+                  <span>sureshyadav3155@gmail.com</span>
                 </div>
                 <div className="info-item">
                   <FaMapMarkerAlt className="contact-icon" />
